@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-finanzas-cuantitativas",
+  "version": "1.0.0",
+  "description": "Suite especializada en finanzas cuantitativas, derivados, renta fija, swaps, renta variable, evaluación de proyectos y riesgo crediticio con rigor matemático e intuición económica.",
+  "owner": {
+    "name": "Especialista Cuantitativo"
+  },
+  "plugins": [
+    {
+      "name": "finanzas-cuantitativas-core",
+      "description": "Paquete integral de habilidades técnicas y analíticas para mercados financieros, valuación y gestión de riesgos.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/renta-fija-y-swaps",
+        "./skills/opciones-y-derivados",
+        "./skills/renta-variable-y-proyectos",
+        "./skills/riesgo-crediticio"
+      ]
+    }
+  ]
+}
